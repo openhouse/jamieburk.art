@@ -1,9 +1,9 @@
 <!-- GENERATED FILE. DO NOT EDIT. -->
 # Knowledge Wiki health
 
-**Source commit:** `747605e3c34a6426c027a1c85ff82c3a6275ac36`
-**Generation time:** 2026-08-14T11:32:41-04:00
-**Source fingerprint:** `e4fc52c24bbf54e2f4cd03c7f545b8eb1d0af9c4a3ed28af19991b37897fcb60`
+**Source commit:** `c455e96f08169b8746b6cdf5fe73d4991c2eab9d`
+**Generation time:** 2026-11-28T19:24:22-05:00
+**Source fingerprint:** `33226c327a65461d19b79b95691a294f52ab111763a5bc01e594d8d289bb285b`
 
 Wiki health is reported as hard gates, diagnostics, and human authority gates. These are not averaged into one synthetic score.
 
@@ -16,9 +16,9 @@ Wiki health is reported as hard gates, diagnostics, and human authority gates. T
 ## Diagnostics
 
 - Governed records: 445
-- Typed relations: 1578
+- Typed relations: 1573
 - Evidence relations: 20
-- Prose links: 496
+- Prose links: 497
 - Root-reachable governed records: 237
 - Type-aware orphans: 0
 - Type-aware dead ends: 0
