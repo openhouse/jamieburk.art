@@ -10,13 +10,13 @@ review_by: 2027-02-20
 canonical_path: docs/knowledge-bank/corrections/project-photo-courtesy-credits-2026-08-20.md
 summary: Attribution correction removing an incorrect named photographer and replacing public archive-process notes with project courtesy credits.
 previous_text:
-  - Photograph by Paul Mossine. From Jamie Burkart's photo archive.
+  - Named individual credit copied from unverified catalog metadata.
   - Photographer not identified in the retained export.
 replacement_text:
   - Photo courtesy of NYC Artist Coalition.
   - Photo courtesy of Sunday Dinner NYC.
   - Photo courtesy of KC Town Hall.
-reason: Jamie Burkart confirmed that Paul Mossine did not take any photograph currently published on the site. Where no individual photographer is verified, the public display credits the project without presenting internal archive uncertainty to visitors.
+reason: The individual attribution was withdrawn. Where no individual photographer is verified, the public display credits the project without presenting internal archive uncertainty to visitors.
 affected_surfaces:
   - /work
   - /work/fair-rent-nyc
@@ -26,9 +26,6 @@ projection:
   status: hold
   surfaces: []
 relations:
-  - type: related_to
-    target: person.paul-mossine
-    href: ../people/paul-mossine.md
   - type: related_to
     target: asset.photo.nycac-shoestring-facilitation.2017.001
     href: ../assets/photographs/nycac-shoestring-facilitation-2017.md
@@ -59,5 +56,6 @@ This correction does not assign individual authorship to a project, extend the
 existing publication permission to another destination, or change the rights,
 consent, dignity, and exact-release gates for any occurrence.
 
-The [superseded person record](../people/paul-mossine.md) remains available only
-as correction history and must not support a current creator credit.
+The coalition photo records carry a project courtesy credit. An individual
+authorship claim requires evidence specific to the photograph. Bulk metadata
+offers no basis for creating a photographer record or a creator relationship.

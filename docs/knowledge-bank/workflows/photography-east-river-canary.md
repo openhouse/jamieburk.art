@@ -148,3 +148,11 @@ For each promoted asset:
 The tooling supports seeing, memory, correction, and reversibility. It does not
 select by vote or score, speak for a named artist, confer rights or consent, or
 publish. Jamie remains the publication decision owner.
+
+## Correcting a credit propagated from batch metadata
+
+Update the source asset, its preferred statement, each dependent placement and
+the photo manifest. Remove any person record created solely by the erroneous
+credit and its generated backlink. Regenerate the graph and verify the source
+records, derived captions and project page. Preserve independently verified
+credits on other photographs. A project courtesy credit identifies the supplier.

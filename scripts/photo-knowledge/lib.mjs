@@ -13,6 +13,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import matter from "gray-matter";
 import ts from "typescript";
 
+import { hasWithdrawnPhotoCredit } from "./withdrawn-credits.mjs";
 import { readApprovedRender } from "../check-social-preview-render.mjs";
 
 export const defaultRepoRoot = path.resolve(
@@ -691,6 +692,9 @@ export function evaluatePhotoKnowledgeModel(model) {
       const placements = photo?.placementIds?.map((id) => record(id)) ?? [];
       return (
         photo?.credit === credit &&
+        (credit !== "Photo courtesy of NYC Artist Coalition." ||
+          (photoAsset?.creator_state === "unresolved" &&
+           !photoAsset.statements.some((entry) => entry.property === "creator" && entry.rank === "preferred"))) &&
         photo?.creditAssertionIds?.includes(statementId) &&
         statement?.property === "display_credit" &&
         statement?.value === credit &&
@@ -706,13 +710,13 @@ export function evaluatePhotoKnowledgeModel(model) {
       const matcher = new RegExp(pattern, "i");
       return publicPhotoManifest?.every((item) => !matcher.test(item.credit ?? ""));
     }) &&
-    recordsById["person.paul-mossine"]?.status === "superseded" &&
-    recordsById["person.paul-mossine"]?.projection?.status === "hold" &&
-    !/Paul Mossine/i.test(
-      model.sourceTexts[
-        "apps/www/src/data/knowledge-bank/participation-images-2026-08.ts"
-      ] ?? ""
-    );
+    Object.values(recordsById).every((item) => {
+      const relations = item.relations?.map((relation) => relation.target) ?? [];
+      const coalitionRecord = /nycac|nyc.artist.coalition|save.nyc.spaces|fair.rent.nyc|project.courtesy.credits/i
+        .test([item.id, item.path, item.title, ...relations].join(" "));
+      return !coalitionRecord || !hasWithdrawnPhotoCredit(JSON.stringify(item));
+    }) &&
+    !hasWithdrawnPhotoCredit(model.sourceTexts["apps/www/src/data/knowledge-bank/participation-images-2026-08.ts"] ?? "");
 
   const manifestAligned =
     east?.wikiId === canary.assetId &&

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "generatedAt": "2026-10-18T18:46:58-04:00",
   "sourceCommit": "d0929c8cfdd7753b7a5d462e4d02e748b7826608",
-  "sourceFingerprint": "b1d956fd925ae2794f254248d63488596a1aa7cc93a3134aaf10d22ccf1452e5",
+  "sourceFingerprint": "58d82249f76d1ff5d1da855958b423d23a020a5a6242194600cfee416cfce276",
   "rootId": "index.knowledge-wiki",
   "nodes": [
     {
@@ -4318,19 +4318,6 @@
       "aliases": [],
       "lastReviewed": "2026-08-13",
       "reviewBy": "2026-09-13"
-    },
-    {
-      "id": "person.paul-mossine",
-      "path": "docs/knowledge-bank/people/paul-mossine.md",
-      "title": "Paul Mossine",
-      "kind": "person",
-      "status": "superseded",
-      "visibility": "public-safe",
-      "sensitivity": "low",
-      "summary": "Superseded attribution record retained to document the correction of an inaccurate photographer credit.",
-      "aliases": [],
-      "lastReviewed": "2026-08-20",
-      "reviewBy": "2027-02-20"
     },
     {
       "id": "person.thomas-edlinger",
@@ -12679,14 +12666,6 @@
       "context": null
     },
     {
-      "from": "correction.photo.project-courtesy-credits.2026-08-20",
-      "type": "related_to",
-      "to": "person.paul-mossine",
-      "source": "frontmatter",
-      "href": "../people/paul-mossine.md",
-      "context": null
-    },
-    {
       "from": "decision.callnyc.issue-pathways",
       "type": "informed_by",
       "to": "research.interpretive-layer-source-return.2026-07-19",
@@ -17829,14 +17808,6 @@
       "context": null
     },
     {
-      "from": "person.paul-mossine",
-      "type": "related_to",
-      "to": "correction.photo.project-courtesy-credits.2026-08-20",
-      "source": "frontmatter",
-      "href": "../corrections/project-photo-courtesy-credits-2026-08-20.md",
-      "context": null
-    },
-    {
       "from": "person.thomas-edlinger",
       "type": "related_to",
       "to": "opportunity.uibk.studio3.postdoc.arch-15927",
@@ -22343,15 +22314,6 @@
       "to": "portfolio.work.callnyc",
       "fragment": null,
       "line": 6,
-      "kind": "link"
-    },
-    {
-      "fromPath": "docs/knowledge-bank/corrections/project-photo-courtesy-credits-2026-08-20.md",
-      "from": "correction.photo.project-courtesy-credits.2026-08-20",
-      "toPath": "docs/knowledge-bank/people/paul-mossine.md",
-      "to": "person.paul-mossine",
-      "fragment": null,
-      "line": 12,
       "kind": "link"
     },
     {

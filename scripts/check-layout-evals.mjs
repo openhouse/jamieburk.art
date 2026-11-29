@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { hasWithdrawnPhotoCredit } from "./photo-knowledge/withdrawn-credits.mjs";
 import { readApprovedRender } from "./check-social-preview-render.mjs";
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
@@ -99,7 +100,7 @@ export function evaluateLayout(root = defaultRoot, overrides = {}, environment =
       );
     }
   }
-  if (/Paul Mossine|retained export|photographer not identified|photographer unresolved|authorship remains under review/i.test(manifest)) {
+  if (hasWithdrawnPhotoCredit(manifest) || /retained export|photographer not identified|photographer unresolved|authorship remains under review/i.test(manifest)) {
     fail(
       "manifest-bound-publication",
       "Public visual credits must use verified creator attribution or a clean project courtesy line, never an incorrect byline or archive-process note."

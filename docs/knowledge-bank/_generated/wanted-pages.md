@@ -3,7 +3,7 @@
 
 **Source commit:** `d0929c8cfdd7753b7a5d462e4d02e748b7826608`
 **Generation time:** 2026-10-18T18:46:58-04:00
-**Source fingerprint:** `b1d956fd925ae2794f254248d63488596a1aa7cc93a3134aaf10d22ccf1452e5`
+**Source fingerprint:** `58d82249f76d1ff5d1da855958b423d23a020a5a6242194600cfee416cfce276`
 
 - `source.nycac.founding-and-handoff.2016-2018` - NYC Artist Coalition founding and handoff source set; requested by `index.knowledge-wiki.living-archive`: Needed to deepen formation chronology and collaborator-specific credit with public-safe originals.
 - `source.wowlist.product-decision-history` - WOWList product decision history; requested by `index.knowledge-wiki.living-archive`: Needed to connect database and code evidence with collaborator-reviewed product reasoning and adoption chronology.

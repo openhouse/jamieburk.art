@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { createHash } from "node:crypto";
+import { hasWithdrawnPhotoCredit } from "../photo-knowledge/withdrawn-credits.mjs";
 
 import {
   computePhotoBindingFingerprintFromModel,
@@ -254,10 +256,27 @@ test("project photographs use their exact courtesy credits when no creator is ve
 test("an incorrect named photographer fails the project courtesy policy", async () => {
   const model = await baselineModel();
   model.portfolioPhotos.nycacShoestringFacilitation.credit =
-    "Photograph by Paul Mossine. From Jamie Burkart's photo archive.";
+    "Photograph by Example Photographer.";
   const result = evaluatePhotoKnowledgeModel(model);
   assert.equal(result.checks.project_courtesy_credit_policy, false);
   assert.equal(result.passed, false);
+});
+
+test("withdrawn credits match imported names and graph slugs without matching unrelated names", () => {
+  const example = "samriver";
+  const signatures = new Map([[example.length, createHash("sha256").update(example).digest("hex")]]);
+  for (const text of ["Sam River", "sam-river", "SAM_RIVER", "SamRiver", "person.sam.river"]) {
+    assert.equal(hasWithdrawnPhotoCredit(text, signatures), true);
+  }
+  assert.equal(hasWithdrawnPhotoCredit("Sam Rivera", signatures), false);
+});
+
+test("a creator claim on a coalition asset cannot hide behind a valid courtesy caption", async () => {
+  const model = await baselineModel();
+  const asset = model.recordsById[model.portfolioPhotos.nycacShoestringFacilitation.wikiId];
+  asset.creator_state = "identified";
+  asset.statements.push({property: "creator", value: "Example photographer", rank: "preferred"});
+  assert.equal(evaluatePhotoKnowledgeModel(model).checks.project_courtesy_credit_policy, false);
 });
 
 test("archive-process language fails the public photo credit policy", async () => {

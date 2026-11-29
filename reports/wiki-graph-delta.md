@@ -3,13 +3,13 @@
 
 **Source commit:** `d0929c8cfdd7753b7a5d462e4d02e748b7826608`
 **Generation time:** 2026-10-18T18:46:58-04:00
-**Source fingerprint:** `b1d956fd925ae2794f254248d63488596a1aa7cc93a3134aaf10d22ccf1452e5`
+**Source fingerprint:** `58d82249f76d1ff5d1da855958b423d23a020a5a6242194600cfee416cfce276`
 
 Compared with the graph artifact at immutable baseline `4b6bc3bff48f4fbefdda2f42aec327645f6a357c` (the original develop snapshot).
 
-- Nodes added: 398
+- Nodes added: 397
 - Nodes removed: 0
-- Edges added: 1399
+- Edges added: 1397
 - Edges removed: 0
 - New type-aware orphans: 0
 - Current rights-review records: 185
@@ -293,7 +293,6 @@ Compared with the graph artifact at immutable baseline `4b6bc3bff48f4fbefdda2f42
 - `person.kathrin-aste`
 - `person.lisa-gelobter`
 - `person.luke-farrell`
-- `person.paul-mossine`
 - `person.thomas-edlinger`
 - `person.warren-sack`
 - `person.zack-parker`

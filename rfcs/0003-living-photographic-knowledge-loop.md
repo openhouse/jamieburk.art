@@ -2901,7 +2901,10 @@ No step automatically advances the next human gate.
 - Create the asset, set, evaluation, decision, projection, recollection, and
   inquiry records.
 - Add `wikiId` and placement binding to the existing Layout C manifest.
-- Correct the public creator credit.
+- Correct the public creator credit. A withdrawn batch attribution must also
+  disappear from the current coalition graph, backlink indexes and generated
+  exports. Use the existing project courtesy line where that is the verified
+  display credit. Require photograph-specific evidence to introduce a creator.
 - Add validation and rollback tests.
 - Keep production and indexing open.
 
