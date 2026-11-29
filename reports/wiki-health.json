@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-08-14T11:32:41-04:00",
-  "sourceCommit": "747605e3c34a6426c027a1c85ff82c3a6275ac36",
-  "sourceFingerprint": "e4fc52c24bbf54e2f4cd03c7f545b8eb1d0af9c4a3ed28af19991b37897fcb60",
+  "generatedAt": "2026-11-28T19:24:22-05:00",
+  "sourceCommit": "c455e96f08169b8746b6cdf5fe73d4991c2eab9d",
+  "sourceFingerprint": "33226c327a65461d19b79b95691a294f52ab111763a5bc01e594d8d289bb285b",
   "hardGates": {
     "passed": true,
     "errorCount": 0,
@@ -32,10 +32,10 @@
       "opportunity": 10,
       "projection": 13
     },
-    "typedRelations": 1578,
+    "typedRelations": 1573,
     "evidenceRelations": 20,
     "relationTypeCounts": {
-      "collaborated_with": 5,
+      "collaborated_with": 3,
       "documents": 41,
       "evidence:context": 7,
       "evidence:direct-support": 10,
@@ -45,14 +45,14 @@
       "part_of": 14,
       "participated_in": 3,
       "projected_to": 17,
-      "related_to": 1010,
+      "related_to": 1007,
       "resulted_in": 6,
       "supersedes": 1,
       "supports": 26,
       "uses_method": 35,
       "uses_source": 350
     },
-    "proseLinks": 496,
+    "proseLinks": 497,
     "rootReachable": 237,
     "orphanCount": 0,
     "deadEndCount": 0,

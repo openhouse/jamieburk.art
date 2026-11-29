@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-08-14T11:32:41-04:00",
-  "sourceCommit": "747605e3c34a6426c027a1c85ff82c3a6275ac36",
-  "sourceFingerprint": "e4fc52c24bbf54e2f4cd03c7f545b8eb1d0af9c4a3ed28af19991b37897fcb60",
+  "generatedAt": "2026-11-28T19:24:22-05:00",
+  "sourceCommit": "c455e96f08169b8746b6cdf5fe73d4991c2eab9d",
+  "sourceFingerprint": "33226c327a65461d19b79b95691a294f52ab111763a5bc01e594d8d289bb285b",
   "rootId": "index.knowledge-wiki",
   "nodes": [
     {
@@ -208,10 +208,10 @@
       "status": "maintained",
       "visibility": "public-safe",
       "sensitivity": "low",
-      "summary": "Public-safe record for Paul Mossine's July 24, 2017 photograph of Jamie Burkart facilitating a coalition working session at Shoestring Press.",
+      "summary": "Public-safe record for a July 24, 2017 NYC Artist Coalition photograph of Jamie Burkart facilitating a coalition working session at Shoestring Press.",
       "aliases": [],
-      "lastReviewed": "2026-08-13",
-      "reviewBy": "2027-02-13"
+      "lastReviewed": "2026-11-28",
+      "reviewBy": "2027-02-20"
     },
     {
       "id": "asset.photo.project-site.fair-rent-nyc-2019-03-18-small-business-rally-1-2oqjovylzb",
@@ -2366,10 +2366,10 @@
       "status": "maintained",
       "visibility": "public-safe",
       "sensitivity": "low",
-      "summary": "Public-safe record for Paul Mossine's October 11, 2017 photograph of the collective Save NYC Spaces town hall room at Market Hotel.",
+      "summary": "Public-safe record for an October 11, 2017 NYC Artist Coalition photograph of the collective Save NYC Spaces town hall room at Market Hotel.",
       "aliases": [],
-      "lastReviewed": "2026-08-13",
-      "reviewBy": "2027-02-13"
+      "lastReviewed": "2026-11-28",
+      "reviewBy": "2027-02-20"
     },
     {
       "id": "asset.photo.project-site.save-nyc-spaces-save-nyc-spaces-group-tnyszfjgnt",
@@ -4041,7 +4041,7 @@
       "status": "maintained",
       "visibility": "public-safe",
       "sensitivity": "low",
-      "summary": "Photographer credited in the retained metadata for the selected 2017 Shoestring Press and Market Hotel NYC Artist Coalition photographs.",
+      "summary": "The KC Town Hall roof-work source record includes a retained photographer credit.",
       "aliases": [],
       "lastReviewed": "2026-08-13",
       "reviewBy": "2027-02-13"
@@ -4342,8 +4342,8 @@
       "sensitivity": "low",
       "summary": "Exact public occurrence binding the Market Hotel banner derivative to the public-room panel in the Fair Rent NYC participation sequence.",
       "aliases": [],
-      "lastReviewed": "2026-08-13",
-      "reviewBy": "2027-02-13"
+      "lastReviewed": "2026-08-20",
+      "reviewBy": "2027-02-20"
     },
     {
       "id": "projection.photo.fair-rent-nyc.shoestring-facilitation",
@@ -4355,8 +4355,8 @@
       "sensitivity": "low",
       "summary": "Exact public occurrence binding the Shoestring Press derivative to the working-alignment panel in the Fair Rent NYC participation sequence.",
       "aliases": [],
-      "lastReviewed": "2026-08-13",
-      "reviewBy": "2027-02-13"
+      "lastReviewed": "2026-08-20",
+      "reviewBy": "2027-02-20"
     },
     {
       "id": "projection.photo.kc-town-hall.roof-work",
@@ -5458,10 +5458,10 @@
       "status": "maintained",
       "visibility": "summary-only",
       "sensitivity": "low",
-      "summary": "Public-safe metadata capsule for the two selected NYC Artist Coalition portfolio photographs, retaining only creator, date, general place, visible content, derivative identity, and archive custody.",
+      "summary": "Public-safe metadata capsule for the two selected NYC Artist Coalition portfolio photographs, retaining only creator state, project courtesy credit, date, general place, visible content, derivative identity, and archive custody.",
       "aliases": [],
-      "lastReviewed": "2026-08-13",
-      "reviewBy": "2027-02-13"
+      "lastReviewed": "2026-11-28",
+      "reviewBy": "2027-02-20"
     },
     {
       "id": "source.photo-metadata.portfolio-cover-images.2026.public-safe",
@@ -6193,14 +6193,6 @@
       "to": "source.nycac.dcla-formation-source-return.2026-07",
       "source": "frontmatter",
       "href": "../../sources/archives/nycac-dcla-formation-source-return-2026-07.md",
-      "context": null
-    },
-    {
-      "from": "asset.photo.nycac-shoestring-facilitation.2017.001",
-      "type": "collaborated_with",
-      "to": "person.paul-mossine",
-      "source": "frontmatter",
-      "href": "../../people/paul-mossine.md",
       "context": null
     },
     {
@@ -10721,14 +10713,6 @@
       "to": "source.nycac.project-site-photograph-census.2026-07-28",
       "source": "frontmatter",
       "href": "../../../sources/archives/nycac-project-site-photograph-census-2026-07.md",
-      "context": null
-    },
-    {
-      "from": "asset.photo.project-site.save-nyc-spaces-save-nyc-spaces-group-photo-nyc-artist-coalition-6y2gjc2",
-      "type": "collaborated_with",
-      "to": "person.paul-mossine",
-      "source": "frontmatter",
-      "href": "../../../people/paul-mossine.md",
       "context": null
     },
     {
@@ -15887,17 +15871,9 @@
     {
       "from": "person.paul-mossine",
       "type": "related_to",
-      "to": "asset.photo.nycac-shoestring-facilitation.2017.001",
+      "to": "asset.photo.kc-town-hall.roof-work.2019.001",
       "source": "frontmatter",
-      "href": "../assets/photographs/nycac-shoestring-facilitation-2017.md",
-      "context": null
-    },
-    {
-      "from": "person.paul-mossine",
-      "type": "related_to",
-      "to": "asset.photo.project-site.save-nyc-spaces-save-nyc-spaces-group-photo-nyc-artist-coalition-6y2gjc2",
-      "source": "frontmatter",
-      "href": "../assets/photographs/project-sites/save-nyc-spaces-save-nyc-spaces-group-photo-nyc-artist-coalition-6y2gjc2.md",
+      "href": "../assets/photographs/kc-town-hall-roof-work-2019.md",
       "context": null
     },
     {
@@ -18253,14 +18229,6 @@
       "context": null
     },
     {
-      "from": "source.permission.jamie-portfolio-album.2026-08-13",
-      "type": "related_to",
-      "to": "person.paul-mossine",
-      "source": "frontmatter",
-      "href": "../../people/paul-mossine.md",
-      "context": null
-    },
-    {
       "from": "source.permission.kc-town-hall.tired-of-tires-portfolio.2026-08-14",
       "type": "related_to",
       "to": "asset.design.kc-town-hall.tired-of-tires-flyer.2019.001",
@@ -18290,14 +18258,6 @@
       "to": "asset.photo.east-river-manhattan-bridge.2022.001",
       "source": "frontmatter",
       "href": "../../assets/photographs/east-river-manhattan-bridge-2022.md",
-      "context": null
-    },
-    {
-      "from": "source.photo-metadata.nycac-participation-images.2017.public-safe",
-      "type": "related_to",
-      "to": "person.paul-mossine",
-      "source": "frontmatter",
-      "href": "../../people/paul-mossine.md",
       "context": null
     },
     {
@@ -20538,19 +20498,10 @@
     {
       "fromPath": "docs/knowledge-bank/indexes/photography.md",
       "from": "index.knowledge-wiki.photography",
-      "toPath": "docs/knowledge-bank/indexes/photo-sets/kc-town-hall-fieldwork.md",
-      "to": "index.photo-set.kc-town-hall-fieldwork",
-      "fragment": null,
-      "line": 100,
-      "kind": "link"
-    },
-    {
-      "fromPath": "docs/knowledge-bank/indexes/photography.md",
-      "from": "index.knowledge-wiki.photography",
       "toPath": "docs/knowledge-bank/assets/graphics/kc-town-hall-walkshed-2019.md",
       "to": "asset.graphic.kc-town-hall.walkshed.2019.001",
       "fragment": null,
-      "line": 105,
+      "line": 104,
       "kind": "link"
     },
     {
@@ -20559,7 +20510,7 @@
       "toPath": "docs/knowledge-bank/research-runs/photographic-source-return-2026-07-26.md",
       "to": "research.photographic-source-return.2026-07-26",
       "fragment": null,
-      "line": 107,
+      "line": 106,
       "kind": "link"
     },
     {
@@ -20568,7 +20519,7 @@
       "toPath": "docs/knowledge-bank/indexes/photo-sets/nycac-project-sites-2017-2026.md",
       "to": "index.photo-set.nycac-project-sites.2017-2026",
       "fragment": null,
-      "line": 112,
+      "line": 111,
       "kind": "link"
     },
     {
@@ -20601,19 +20552,10 @@
     {
       "fromPath": "docs/knowledge-bank/indexes/photography.md",
       "from": "index.knowledge-wiki.photography",
-      "toPath": "docs/knowledge-bank/people/paul-mossine.md",
-      "to": "person.paul-mossine",
-      "fragment": null,
-      "line": 20,
-      "kind": "link"
-    },
-    {
-      "fromPath": "docs/knowledge-bank/indexes/photography.md",
-      "from": "index.knowledge-wiki.photography",
       "toPath": "docs/knowledge-bank/assets/photographs/sunday-dinner-shared-map-2013.md",
       "to": "asset.photo.sunday-dinner.shared-map.2013.001",
       "fragment": null,
-      "line": 22,
+      "line": 21,
       "kind": "link"
     },
     {
@@ -20621,6 +20563,15 @@
       "from": "index.knowledge-wiki.photography",
       "toPath": "docs/knowledge-bank/assets/photographs/kc-town-hall-roof-work-2019.md",
       "to": "asset.photo.kc-town-hall.roof-work.2019.001",
+      "fragment": null,
+      "line": 23,
+      "kind": "link"
+    },
+    {
+      "fromPath": "docs/knowledge-bank/indexes/photography.md",
+      "from": "index.knowledge-wiki.photography",
+      "toPath": "docs/knowledge-bank/people/paul-mossine.md",
+      "to": "person.paul-mossine",
       "fragment": null,
       "line": 24,
       "kind": "link"
@@ -20631,7 +20582,7 @@
       "toPath": "docs/knowledge-bank/evaluations/curatorial/portfolio-project-covers-2026-08-13.md",
       "to": "evaluation.curatorial.portfolio-project-covers.2026-08-13",
       "fragment": null,
-      "line": 26,
+      "line": 25,
       "kind": "link"
     },
     {
@@ -20640,7 +20591,7 @@
       "toPath": "docs/knowledge-bank/sources/permissions/jamie-portfolio-album-2026-08-13.md",
       "to": "source.permission.jamie-portfolio-album.2026-08-13",
       "fragment": null,
-      "line": 31,
+      "line": 30,
       "kind": "link"
     },
     {
@@ -20649,7 +20600,7 @@
       "toPath": "docs/knowledge-bank/sources/kc-town-hall-tired-of-tires-design-field-archive-2026.md",
       "to": "source.kc-town-hall.tired-of-tires.design-field-archive.2019-2022",
       "fragment": null,
-      "line": 39,
+      "line": 38,
       "kind": "link"
     },
     {
@@ -20658,7 +20609,7 @@
       "toPath": "docs/knowledge-bank/assets/graphics/kc-town-hall-tired-of-tires-flyer-2019.md",
       "to": "asset.design.kc-town-hall.tired-of-tires-flyer.2019.001",
       "fragment": null,
-      "line": 43,
+      "line": 42,
       "kind": "link"
     },
     {
@@ -20667,7 +20618,7 @@
       "toPath": "docs/knowledge-bank/assets/photographs/kc-town-hall-tired-of-tires-before-2022.md",
       "to": "asset.photo.kc-town-hall.tired-of-tires-before.2022.001",
       "fragment": null,
-      "line": 44,
+      "line": 43,
       "kind": "link"
     },
     {
@@ -20676,7 +20627,7 @@
       "toPath": "docs/knowledge-bank/assets/photographs/kc-town-hall-tired-of-tires-after-2022.md",
       "to": "asset.photo.kc-town-hall.tired-of-tires-after.2022.001",
       "fragment": null,
-      "line": 45,
+      "line": 44,
       "kind": "link"
     },
     {
@@ -20685,7 +20636,7 @@
       "toPath": "docs/knowledge-bank/sources/permissions/kc-town-hall-tired-of-tires-portfolio-2026-08-14.md",
       "to": "source.permission.kc-town-hall.tired-of-tires-portfolio.2026-08-14",
       "fragment": null,
-      "line": 47,
+      "line": 46,
       "kind": "link"
     },
     {
@@ -20694,7 +20645,7 @@
       "toPath": "docs/knowledge-bank/assets/photographs/east-river-manhattan-bridge-2022.md",
       "to": "asset.photo.east-river-manhattan-bridge.2022.001",
       "fragment": null,
-      "line": 72,
+      "line": 71,
       "kind": "link"
     },
     {
@@ -20703,7 +20654,7 @@
       "toPath": "docs/knowledge-bank/indexes/photo-sets/east-river-canoe-2022.md",
       "to": "index.photo-set.east-river-canoe.2022",
       "fragment": null,
-      "line": 73,
+      "line": 72,
       "kind": "link"
     },
     {
@@ -20712,7 +20663,7 @@
       "toPath": "docs/knowledge-bank/people/elana-gordon.md",
       "to": "person.elana-gordon",
       "fragment": null,
-      "line": 74,
+      "line": 73,
       "kind": "link"
     },
     {
@@ -20721,7 +20672,7 @@
       "toPath": "docs/knowledge-bank/sources/photo-metadata/east-river-2022-public-safe.md",
       "to": "source.photo-metadata.east-river.2022.public-safe",
       "fragment": null,
-      "line": 75,
+      "line": 74,
       "kind": "link"
     },
     {
@@ -20730,7 +20681,7 @@
       "toPath": "docs/knowledge-bank/sources/permissions/elana-gordon-east-river-portfolio-2026.md",
       "to": "source.permission.elana-gordon.east-river.2026-07",
       "fragment": null,
-      "line": 76,
+      "line": 75,
       "kind": "link"
     },
     {
@@ -20739,7 +20690,7 @@
       "toPath": "docs/knowledge-bank/evaluations/curatorial/layout-c-home-east-river-v1.md",
       "to": "evaluation.curatorial.layout-c.home-east-river.v1",
       "fragment": null,
-      "line": 77,
+      "line": 76,
       "kind": "link"
     },
     {
@@ -20748,7 +20699,7 @@
       "toPath": "docs/knowledge-bank/decisions/photography/layout-c-home-east-river-v1.md",
       "to": "decision.photo.layout-c.home-east-river.v1",
       "fragment": null,
-      "line": 78,
+      "line": 77,
       "kind": "link"
     },
     {
@@ -20757,7 +20708,7 @@
       "toPath": "docs/knowledge-bank/decisions/photography/layout-c-resume-no-photo-v1.md",
       "to": "decision.photo.layout-c.resume-no-photo.v1",
       "fragment": null,
-      "line": 79,
+      "line": 78,
       "kind": "link"
     },
     {
@@ -20766,7 +20717,7 @@
       "toPath": "docs/knowledge-bank/decisions/photography/pre-launch-rights-narrowing-2026-07-28.md",
       "to": "decision.photo.pre-launch.rights-narrowing.2026-07-28",
       "fragment": null,
-      "line": 80,
+      "line": 79,
       "kind": "link"
     },
     {
@@ -20775,7 +20726,7 @@
       "toPath": "docs/knowledge-bank/projections/photography/layout-c-home-east-river.md",
       "to": "projection.photo.layout-c.home.east-river",
       "fragment": null,
-      "line": 81,
+      "line": 80,
       "kind": "link"
     },
     {
@@ -20784,7 +20735,7 @@
       "toPath": "docs/knowledge-bank/projections/photography/edition-layout-c-2026-07.md",
       "to": "edition.layout-c.2026-07",
       "fragment": null,
-      "line": 82,
+      "line": 81,
       "kind": "link"
     },
     {
@@ -20793,7 +20744,7 @@
       "toPath": "docs/knowledge-bank/corrections/east-river-credit-2026-07.md",
       "to": "correction.photo.east-river-credit.2026-07",
       "fragment": null,
-      "line": 83,
+      "line": 82,
       "kind": "link"
     },
     {
@@ -20802,7 +20753,7 @@
       "toPath": "docs/knowledge-bank/sources/recollections/jamie-canoe-commuting-2026-07.md",
       "to": "source.recollection.jamie-canoe-commuting.2026-07",
       "fragment": null,
-      "line": 84,
+      "line": 83,
       "kind": "link"
     },
     {
@@ -20811,7 +20762,7 @@
       "toPath": "docs/knowledge-bank/research-inquiries/documented-canoe-bike-journeys.md",
       "to": "research-inquiry.documented-canoe-bike-journeys",
       "fragment": null,
-      "line": 85,
+      "line": 84,
       "kind": "link"
     },
     {
@@ -20820,7 +20771,7 @@
       "toPath": "docs/knowledge-bank/workflows/photography-east-river-canary.md",
       "to": "method.photography-east-river-canary",
       "fragment": null,
-      "line": 86,
+      "line": 85,
       "kind": "link"
     },
     {
@@ -20829,7 +20780,7 @@
       "toPath": "rfcs/0003-living-photographic-knowledge-loop.md",
       "to": null,
       "fragment": null,
-      "line": 94,
+      "line": 93,
       "kind": "link"
     },
     {
@@ -20837,6 +20788,15 @@
       "from": "index.knowledge-wiki.photography",
       "toPath": "docs/knowledge-bank/indexes/photo-sets/nycac-dcla-formation-2017.md",
       "to": "index.photo-set.nycac-dcla-formation.2017",
+      "fragment": null,
+      "line": 98,
+      "kind": "link"
+    },
+    {
+      "fromPath": "docs/knowledge-bank/indexes/photography.md",
+      "from": "index.knowledge-wiki.photography",
+      "toPath": "docs/knowledge-bank/indexes/photo-sets/kc-town-hall-fieldwork.md",
+      "to": "index.photo-set.kc-town-hall-fieldwork",
       "fragment": null,
       "line": 99,
       "kind": "link"
@@ -22117,6 +22077,15 @@
       "to": "method.collective-credit-protected-absence",
       "fragment": null,
       "line": 84,
+      "kind": "link"
+    },
+    {
+      "fromPath": "docs/knowledge-bank/people/paul-mossine.md",
+      "from": "person.paul-mossine",
+      "toPath": "docs/knowledge-bank/assets/photographs/kc-town-hall-roof-work-2019.md",
+      "to": "asset.photo.kc-town-hall.roof-work.2019.001",
+      "fragment": null,
+      "line": 4,
       "kind": "link"
     },
     {

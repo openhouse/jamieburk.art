@@ -1,12 +1,11 @@
 <!-- GENERATED FILE. DO NOT EDIT. -->
 # Backlinks to Save NYC Spaces banner at Market Hotel, 2017
 
-**Source commit:** `747605e3c34a6426c027a1c85ff82c3a6275ac36`
-**Generation time:** 2026-08-14T11:32:41-04:00
-**Source fingerprint:** `e4fc52c24bbf54e2f4cd03c7f545b8eb1d0af9c4a3ed28af19991b37897fcb60`
+**Source commit:** `c455e96f08169b8746b6cdf5fe73d4991c2eab9d`
+**Generation time:** 2026-11-28T19:24:22-05:00
+**Source fingerprint:** `33226c327a65461d19b79b95691a294f52ab111763a5bc01e594d8d289bb285b`
 
 - [Photography knowledge loop](../../indexes/photography.md) - `has_asset` (frontmatter)
 - [Photography knowledge loop](../../indexes/photography.md) - `prose_link` (markdown)
-- [Paul Mossine](../../people/paul-mossine.md) - `related_to` (frontmatter)
 - [Fair Rent NYC Market Hotel public-room occurrence](../../projections/photography/fair-rent-nyc-market-hotel-banner.md) - `uses_source` (frontmatter)
 - [Jamie Burkart portfolio-album publication authorization](../../sources/permissions/jamie-portfolio-album-2026-08-13.md) - `related_to` (frontmatter)
