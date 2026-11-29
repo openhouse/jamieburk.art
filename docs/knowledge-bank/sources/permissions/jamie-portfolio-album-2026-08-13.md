@@ -58,9 +58,6 @@ relations:
   - type: related_to
     target: asset.photo.kc-town-hall.roof-work.2019.001
     href: ../../assets/photographs/kc-town-hall-roof-work-2019.md
-  - type: related_to
-    target: person.paul-mossine
-    href: ../../people/paul-mossine.md
 ---
 
 # Jamie Burkart portfolio-album publication authorization

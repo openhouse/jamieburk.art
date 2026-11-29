@@ -125,12 +125,11 @@ sequence with the Let NYC Dance public surface:
 - [August 2026 photographic edition](../projections/photography/edition-launch-2026-08.md)
   binds the five governed photograph occurrences while leaving production and
   indexing open.
-- [Paul Mossine](../people/paul-mossine.md) is credited as photographer for
-  both 2017 case-study images.
+- The two 2017 case-study photographs carry the NYC Artist Coalition courtesy credit.
 - [Sunday Dinner shared map](../assets/photographs/sunday-dinner-shared-map-2013.md)
   shows social infrastructure taking form at a shared table.
 - [KC Town Hall roof work](../assets/photographs/kc-town-hall-roof-work-2019.md)
-  shows field implementation under material conditions.
+  shows field implementation under material conditions. The [photographer record](../people/paul-mossine.md) links to its source credit.
 - [Project-cover curatorial record](../evaluations/curatorial/portfolio-project-covers-2026-08-13.md)
   preserves the bounded selection method, visual sequence, dissent, and human
   publication gates.

@@ -286,3 +286,22 @@ test("the RFC terminology cannot regress to RFP", async () => {
   assert.equal(result.checks.rfc_authority_and_scope_current, false);
   assert.equal(result.passed, false);
 });
+
+test("coalition project courtesy stays distinct from photographer identity", async () => {
+  const model = await baselineModel();
+  const { knowledgeBank } = await import("../../apps/www/src/data/knowledge-bank/records.ts");
+  const pairs = [
+    ["nycacShoestringFacilitation", "SRC-NYCAC-SHOESTRING-PHOTO-2017"],
+    ["nycacMarketHotelBanner", "SRC-NYCAC-MARKET-HOTEL-BANNER-PHOTO-2017"]
+  ];
+  for (const [photoKey, sourceId] of pairs) {
+    const photo = model.portfolioPhotos[photoKey];
+    const asset = model.recordsById[photo.wikiId];
+    const source = knowledgeBank.sources.find(({ id }) => id === sourceId);
+    assert.equal(asset.creator_state, "unresolved");
+    assert.equal(photo.credit, "Photo courtesy of NYC Artist Coalition.");
+    assert(!asset.statements.some(({ property }) => property === "creator"));
+    assert.equal(source.author, undefined);
+    assert.equal(source.media.photographer, undefined);
+  }
+});

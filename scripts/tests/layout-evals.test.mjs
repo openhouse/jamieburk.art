@@ -35,10 +35,10 @@ test("a decorative gradient fails the material-system contract", () => {
   assert(result.failures.some(({ criterion }) => criterion === "human-index-material-system"));
 });
 
-test("removing a participation-sequence photographer credit fails closed", () => {
+test("removing a participation-sequence courtesy credit fails closed", () => {
   const path = "apps/www/src/data/photography.ts";
   const source = readFileSync(path, "utf8").replace(
-    'credit: "Photograph by Paul Mossine. From Jamie Burkart\'s photo archive.",',
+    'credit: "Photo courtesy of NYC Artist Coalition.",',
     ""
   );
   const result = evaluateLayout(process.cwd(), { [path]: source });

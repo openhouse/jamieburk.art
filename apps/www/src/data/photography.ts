@@ -77,7 +77,7 @@ export const portfolioPhotos = {
     alt: "Jamie Burkart, seen from behind, crouches in a garden circle while participants look toward shared handwritten notes on a low grill.",
     caption:
       "Facilitating a coalition working session at Shoestring Press, July 24, 2017.",
-    credit: "Photograph by Paul Mossine. From Jamie Burkart's photo archive.",
+    credit: "Photo courtesy of NYC Artist Coalition.",
     wikiId: "asset.photo.nycac-shoestring-facilitation.2017.001",
     derivativeId: "derivative.photo.nycac-shoestring-facilitation.v1",
     placementIds: ["projection.photo.fair-rent-nyc.shoestring-facilitation"],
@@ -87,8 +87,7 @@ export const portfolioPhotos = {
       "statement.photo.nycac-shoestring.facilitation.v1"
     ],
     creditAssertionIds: [
-      "statement.photo.nycac-shoestring.creator.v1",
-      "statement.photo.nycac-shoestring.custody.v1"
+      "statement.photo.nycac-shoestring.courtesy-credit.v1"
     ],
     knowledgeStatus: "bound",
     placements: ["fair-rent-nyc"],
@@ -100,7 +99,7 @@ export const portfolioPhotos = {
       indexing: "open"
     },
     publicUseBoundary:
-      "Jamie authorized this exact portfolio occurrence from the designated portfolio album. Paul Mossine is credited as photographer; private People tags, location data, and archive identifiers remain outside the public bundle."
+      "Credit this occurrence to NYC Artist Coalition. Private People tags, location data, and archive identifiers remain outside the public bundle."
   },
   nycacMarketHotelBanner: {
     id: "nycac-market-hotel-banner",
@@ -110,7 +109,7 @@ export const portfolioPhotos = {
     alt: "Organizers, artists, and public officials hold a hand-painted Save NYC Spaces and NYC Artist Coalition banner in front of a packed Market Hotel room.",
     caption:
       "A collective Save NYC Spaces town hall at Market Hotel, October 11, 2017.",
-    credit: "Photograph by Paul Mossine. From Jamie Burkart's photo archive.",
+    credit: "Photo courtesy of NYC Artist Coalition.",
     wikiId:
       "asset.photo.project-site.save-nyc-spaces-save-nyc-spaces-group-photo-nyc-artist-coalition-6y2gjc2",
     derivativeId: "derivative.photo.nycac-market-hotel-banner.v1",
@@ -121,8 +120,7 @@ export const portfolioPhotos = {
       "statement.photo.nycac-market-hotel.collective-event.v1"
     ],
     creditAssertionIds: [
-      "statement.photo.nycac-market-hotel.creator.v1",
-      "statement.photo.nycac-market-hotel.custody.v1"
+      "statement.photo.nycac-market-hotel.courtesy-credit.v1"
     ],
     knowledgeStatus: "bound",
     placements: ["fair-rent-nyc"],
@@ -134,7 +132,7 @@ export const portfolioPhotos = {
       indexing: "open"
     },
     publicUseBoundary:
-      "Jamie authorized this exact portfolio occurrence from the designated portfolio album. Paul Mossine is credited as photographer; the image documents a collective room and does not establish individual remarks, endorsement, attendance count, or sole causation."
+      "Credit this occurrence to NYC Artist Coalition. The image documents a collective room and does not establish individual remarks, endorsement, attendance count, or sole causation."
   },
   sundayDinnerSharedMap: {
     id: "sunday-dinner-shared-map",
